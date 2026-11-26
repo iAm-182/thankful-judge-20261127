@@ -19,7 +19,7 @@ TEXT = (
     "and your shoes are waiting just inside it, laces loose.\n"
     "\n"
     "Nothing here is in a hurry. The day has done its asking. "
-    "Slip your feet out of the long hours and let them rest on the cool floor a while.\n"
+    "Slip your feet out of the long hours and let them rest on the cool floor for a while.\n"
     "\n"
     "For now, just this: the open door, the cool floor, the quiet after so much reading. "
     "The road beyond it will still be there when you are ready."
